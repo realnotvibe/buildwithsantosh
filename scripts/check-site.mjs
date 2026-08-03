@@ -2,7 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const required = ['index.html', 'public/robots.txt', 'public/sitemap.xml', 'public/llms.txt', 'public/humans.txt', 'public/manifest.webmanifest'];
+const sourceHtml = 'source/index.html';
+const required = [sourceHtml, 'public/robots.txt', 'public/sitemap.xml', 'public/llms.txt', 'public/humans.txt', 'public/manifest.webmanifest'];
 const failures = [];
 
 for (const file of required) {
@@ -23,7 +24,7 @@ for (const file of textFiles) {
   if (fs.readFileSync(file, 'utf8').includes('—')) failures.push(`Em dash found in ${path.relative(root, file)}`);
 }
 
-const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const html = fs.readFileSync(path.join(root, sourceHtml), 'utf8');
 for (const token of ['application/ld+json', 'Santosh Bharadwaj Rangavajjula', 'Product Manager', 'Google Scholar', 'og:title']) {
   if (!html.includes(token)) failures.push(`index.html missing ${token}`);
 }

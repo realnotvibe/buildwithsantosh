@@ -21,9 +21,21 @@ npm run preview
 
 ## Deployment
 
-The repository includes a GitHub Pages workflow. Push to `main`, enable GitHub Pages with GitHub Actions as the source, and the workflow will publish `dist/`.
+GitHub Pages for this repository is configured to publish from the `main` branch root. Source files live under `source/`; the compiled production artifact is generated into `dist/` and copied to the repository root.
 
-The Vite base path, canonical URL, sitemap and Open Graph URLs currently target:
+Before committing a release:
+
+```bash
+npm run publish:root
+```
+
+Then commit and push the generated root files. GitHub Pages republishes them automatically.
+
+Local production preview:
+
+`http://127.0.0.1:4174/buildwithsantosh/`
+
+Public site:
 
 `https://realnotvibe.github.io/buildwithsantosh/`
 
