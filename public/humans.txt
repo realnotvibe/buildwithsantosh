@@ -1,0 +1,10 @@
+# humans.txt
+
+Owner and subject: Santosh Bharadwaj Rangavajjula
+Role: Product Manager, Product Owner, Architect and AI PM
+Location: Stockholm, Sweden
+Contact: rsb.bth@gmail.com
+
+Built with semantic HTML, Tailwind CSS, Three.js and GSAP.
+The motion respects reduced-motion preferences and uses a static mobile fallback.
+Profile claims come from Santosh's supplied CV, public profile, publications and recommendations.

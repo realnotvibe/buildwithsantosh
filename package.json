@@ -1,0 +1,22 @@
+{
+  "name": "buildwithsantosh",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node scripts/check-site.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lucide": "^0.468.0",
+    "three": "^0.179.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "tailwindcss": "^4.1.12",
+    "vite": "^7.1.2"
+  }
+}

@@ -1,0 +1,46 @@
+# Santosh Bharadwaj Rangavajjula
+
+Santosh Bharadwaj Rangavajjula is a Stockholm-based Product Manager, Product Owner, architect and AI Product Manager. He turns customer problems into products people choose.
+
+## Career evidence
+
+- Scania: understood truck dealers and workshop teams; helped shape curated recommendations from vehicle performance, diagnostics and other parameters so workshops could sell better and faster.
+- Axis Communications: L3 support had 62,000 pending tickets, about 12,000 new tickets per year and five developers. The work removed redundancy and noise and used machine learning for classification and recommendations. Average L3 turnaround moved from six months to one week.
+- Ericsson CAT SW: used machine learning with error segments stored in Ericsson Insight and automatically classified 46 percent of recorded error segments.
+- Nasdaq: worked around the matching engine at the heart of the stock exchange, operating at roughly 20,000 transactions per second with sub-millisecond latency and requirements including GDPR and MiFID.
+- Tele2: modernized the technology stack and automated mobile-data provisioning at scale.
+- IFS: built equivalent IoT, streaming and analytics pipelines across Azure and AWS to compare performance and cost.
+
+## Hyper Island project studio
+
+- Hyper Island Africa: 10 interviews, 18 market parameters and more than 40,000 job ads informed market-entry, program and partnership recommendations.
+- Kombucha Boss: personas, circular product opportunities, B2B and B2C channels, social content and launch concept for a kombucha company.
+- Orbit Ventures: psychological safety and hybrid-culture research, digital culture lab prototype and policy recommendations for a venture-capital firm.
+- Stockholms Läns Museum: visitor analytics, five-platform benchmark and mobile-first, multi-platform museum strategy for a regional public museum.
+- VenYou: artist pain points, design sprint, mobile prototype, interviews and surveys.
+- ForestWalk: Swedish forest-walking problem, business model, Figma prototype and need validation.
+
+## Public GitHub work
+
+- THermes: multi-broker agentic trading platform with autonomous risk profiles, MCP and multi-angle market analysis.
+- PO-Helper: product-owner assistant that turns Jira epics and comments into structured insights and Jira-ready drafts.
+- Product Management Platform: feedback, prioritization, roadmaps, backlog flow and delivery integrations.
+- Cumin & Co: Django commerce product with Stripe, provenance data, tests and AWS deployment workflows.
+- Smart Trader: AI-assisted market product with broker execution, risk controls and highly available AWS architecture.
+- GitLab HA IaC: infrastructure as code and delivery pipelines for highly available self-hosted GitLab.
+
+## Education and research
+
+- MSc Computer Science, Blekinge Institute of Technology.
+- Business Developer Diploma, Hyper Island.
+- Co-author of "Abuse-Free Optimistic Contract Signing Using RSA for Multiuser Systems", DOI 10.5815/ijitcs.2017.05.02.
+
+## Links
+
+- Portfolio: https://realnotvibe.github.io/buildwithsantosh/
+- LinkedIn: https://www.linkedin.com/in/rsbth/
+- GitHub: https://github.com/realnotvibe
+- Google Scholar: https://scholar.google.com/citations?user=hFDDrX8AAAAJ&hl=en
+- Credly: https://www.credly.com/users/santosh-bharadwaj-rangavajjula/badges/credly
+
+Contact: rsb.bth@gmail.com
