@@ -243,10 +243,11 @@ export function initWorld(canvas){
   renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<800?1.1:1.45));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;renderer.setClearColor(DARK,1);
   const scene=new THREE.Scene();scene.background=new THREE.Color(DARK);scene.fog=new THREE.FogExp2(DARK,.043);const camera=new THREE.PerspectiveCamera(42,1,.1,180);
   const stations=[introStation(),scaniaStation(),axisStation(),ericssonStation(),nasdaqStation(),tele2Station(),ifsStation(),studioStation(),githubStation(),recommendationStation(),aboutStation(),contactStation()];
-  const positions=stations.map((_,i)=>{
+  const basePositions=stations.map((_,i)=>{
     if(i===0||i===7||i===8||i===9) return new THREE.Vector3(i===0?5.35:3.5,i===0?-.35:.15,-i*10.5);
-    return new THREE.Vector3(i%2===0?2.8:-2.8,i===0?-.5:.15,-i*10.5);
+    return new THREE.Vector3(i%2===0?2.8:-2.8,.15,-i*10.5);
   });
+  const positions=basePositions.map(position=>position.clone());
   stations.forEach((s,i)=>{
     s.position.copy(positions[i]);
     if(i===0)s.scale.setScalar(.78);
@@ -259,13 +260,20 @@ export function initWorld(canvas){
     scene.add(s);
   });
   const light=new THREE.PointLight(GREEN,24,14,2);scene.add(light,new THREE.AmbientLight(0x20251d,3));
-  const pointer=new THREE.Vector2();let target=0,progress=0;addEventListener('pointermove',e=>{pointer.x=e.clientX/innerWidth-.5;pointer.y=e.clientY/innerHeight-.5;},{passive:true});
+  const pointer=new THREE.Vector2();let target=0,progress=0,mobileMode=false;addEventListener('pointermove',e=>{pointer.x=e.clientX/innerWidth-.5;pointer.y=e.clientY/innerHeight-.5;},{passive:true});
   const resize=()=>{
-    const mobile=canvas.clientWidth<800;
-    positions[0].x=mobile?1.35:5.35;
-    positions[0].y=mobile?1.65:-.35;
-    stations[0].position.copy(positions[0]);
-    stations[0].scale.setScalar(mobile?.56:.78);
+    mobileMode=canvas.clientWidth<800;
+    positions.forEach((position,index)=>{
+      if(mobileMode){
+        position.set(0,index===0?.15:-.15,-index*10.5);
+        stations[index].scale.setScalar(index===0?.58:index<=6?.7:.66);
+      }else{
+        position.copy(basePositions[index]);
+        stations[index].scale.setScalar(index===0?.78:index>=1&&index<=6?1.12:1);
+      }
+      stations[index].position.copy(position);
+    });
+    camera.fov=mobileMode?52:42;
     camera.aspect=canvas.clientWidth/Math.max(canvas.clientHeight,1);
     camera.updateProjectionMatrix();renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);
   };new ResizeObserver(resize).observe(canvas);resize();
@@ -283,9 +291,9 @@ export function initWorld(canvas){
     const next=Math.min(stations.length-1,idx+1);
     const worldProgress=scaled/(stations.length-1);
     const z=THREE.MathUtils.lerp(6,-(stations.length-1)*10.5+6,worldProgress);
-    const side=THREE.MathUtils.lerp(positions[idx].x>0?-1.25:1.25,positions[next].x>0?-1.25:1.25,local);
-    camera.position.set(side+pointer.x*.42,.45-pointer.y*.28,z);
-    camera.lookAt(THREE.MathUtils.lerp(positions[idx].x,positions[next].x,local)*.46,0,z-6.6);
+    const side=mobileMode?0:THREE.MathUtils.lerp(positions[idx].x>0?-1.25:1.25,positions[next].x>0?-1.25:1.25,local);
+    camera.position.set(side+pointer.x*(mobileMode?.12:.42),mobileMode?.2:.45-pointer.y*(mobileMode?.08:.28),z);
+    camera.lookAt(mobileMode?0:THREE.MathUtils.lerp(positions[idx].x,positions[next].x,local)*.46,mobileMode?-.12:0,z-6.6);
     light.position.set(camera.position.x+2,2.4,camera.position.z-4);
     stations.forEach((s,si)=>{
       s.visible=Math.abs(si-scaled)<.72;
