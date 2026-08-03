@@ -26,4 +26,5 @@ jobs:
           test -f index.html
           test -f robots.txt
           test -f llms.txt
-          grep -q '/buildwithsantosh/assets/' index.html
+          grep -q '/assets/' index.html
+          test "$(cat CNAME)" = "buildwithsantosh.se"

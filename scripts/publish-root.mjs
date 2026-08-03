@@ -18,6 +18,7 @@ const managed = [
   'manifest.webmanifest',
   'favicon.svg',
   'Santosh-Rangavajjula-Product-Manager-CV.pdf',
+  'CNAME',
 ];
 
 for (const entry of managed) {

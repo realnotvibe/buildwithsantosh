@@ -33,11 +33,13 @@ Then commit and push the generated root files. GitHub Pages republishes them aut
 
 Local production preview:
 
-`http://127.0.0.1:4174/buildwithsantosh/`
+`http://127.0.0.1:4174/`
 
 Public site:
 
-`https://realnotvibe.github.io/buildwithsantosh/`
+`https://buildwithsantosh.se/`
+
+The GitHub Pages repository includes a `CNAME` file and the Vite build targets the custom-domain root (`/`).
 
 If the repository name or final domain changes, update those values before publishing.
 

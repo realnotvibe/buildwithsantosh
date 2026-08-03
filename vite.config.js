@@ -5,7 +5,7 @@ import { fileURLToPath, URL } from 'node:url';
 export default defineConfig({
   root: 'source',
   publicDir: '../public',
-  base: '/buildwithsantosh/',
+  base: '/',
   plugins: [tailwindcss()],
   resolve: {
     alias: {

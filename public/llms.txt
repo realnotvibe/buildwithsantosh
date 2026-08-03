@@ -37,7 +37,7 @@ Santosh Bharadwaj Rangavajjula is a Stockholm-based Product Manager, Product Own
 
 ## Links
 
-- Portfolio: https://realnotvibe.github.io/buildwithsantosh/
+- Portfolio: https://buildwithsantosh.se/
 - LinkedIn: https://www.linkedin.com/in/rsbth/
 - GitHub: https://github.com/realnotvibe
 - Google Scholar: https://scholar.google.com/citations?user=hFDDrX8AAAAJ&hl=en

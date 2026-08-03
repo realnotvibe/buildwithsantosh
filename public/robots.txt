@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://realnotvibe.github.io/buildwithsantosh/sitemap.xml
+Sitemap: https://buildwithsantosh.se/sitemap.xml
